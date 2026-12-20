@@ -125,7 +125,8 @@ apa adanya. Pemeriksaan tambahan ada di bawah tiap gate.
   tetap "terlepas dari kerugian nyata") = temuan, kecuali ada alasan tertulis yang
   menjelaskan mengapa angka itu wajar (rationale pembuktian pengurangan). Pelanggaran IP
   dan rahasia dagang boleh di luar batas bila dibatasi pada kerugian nyata yang dibuktikan.
-  Denda non-kompetisi (P-GR-05) dan pengembalian imbalan (P-PR-02) ikut aturan ini: jumlah
+  Denda non-kompetisi (P-GR-05), denda berhenti di tengah pekerjaan (P-GR-06) dan
+  pengembalian imbalan (P-PR-02) ikut aturan ini: jumlah
   dan alasannya harus tertulis di pasal itu sendiri. P-PR-02 tanpa kelima sebab pembebas (a)
   sampai (e), atau dengan jumlah di atas imbalan yang sudah diterima, = temuan. Denda dan
   ganti rugi yang ditagih bersama untuk satu perbuatan = temuan (`perdata.md`, Art. 1307).

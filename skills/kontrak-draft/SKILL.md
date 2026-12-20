@@ -220,6 +220,11 @@ Salin template wadah ke `kontrak.md`, lalu isi dari atas ke bawah.
      kontrak sesudah Pasal Pelanggaran HKI dan Rahasia Dagang. Tambahkan dua kalimat dari
      brief: "Jumlah denda: …" dan "Alasan penetapan jumlah: …". Alasan tidak ada di brief:
      STOP dan tanya Ali (gate G3 menahan denda besar tanpa alasan tertulis).
+   - **P-GR-06** (hanya freelancer; brief menyebut denda bila Pihak Kedua berhenti sebelum
+     pekerjaan selesai): pasal baru di kontrak tepat sebelum Pasal Keadaan yang Membebaskan dari
+     Ganti Rugi, sesudah P-PR-02 bila keduanya dipasang. Tambahkan dua kalimat dari brief:
+     "Jumlah denda: …" dan "Alasan penetapan jumlah: …". Alasan tidak ada di brief: STOP dan
+     tanya Ali. Daftar alasan sah (a) sampai (c) tidak dipersempit; selisih dengan brief dicatat.
    - **P-RHS-07** (brief meminta imbalan dirahasiakan): pasal baru di Lampiran I sesudah Pasal
      Akibat Pelanggaran dan Upaya Hukum.
    - **P-NK-04** (brief meminta larangan menawarkan produk sendiri kepada klien penugasan):

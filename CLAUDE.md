@@ -53,7 +53,9 @@ equal to `shasum -a 256 kontrak.md`. Nothing is rendered without it.
   No tax or BPJS percentage anywhere.
 - **Optional project clauses (KKJ-2):** `P-PR-01` (progress coordination, FL only), `P-PR-02`
   (fee refund when the client cancels, FL only), `P-PR-03` (conduct at the client site),
-  `P-GR-05` (agreed non-compete penalty, amount + written reason from the brief), `P-RHS-07`
+  `P-GR-05` (agreed non-compete penalty, amount + written reason from the brief), `P-GR-06`
+  (FL only: penalty for quitting mid-project without a lawful reason, amount + written reason
+  from the brief, never charged together with damages or P-PR-02), `P-RHS-07`
   (fee confidentiality), `P-NK-04` (no selling own products to the assigned client, max 24
   months). No template slot: `kontrak-draft` step 3 item 9 installs them only when the brief
   asks. Legal basis added to `references/hukum/perdata.md` (Art. 1249, 1601x last paragraph,
